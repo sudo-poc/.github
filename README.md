@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sudo-Sapient/.github/main/brand/sudo-sapient-horizontal-white.png">
+  <img alt="Sudo Sapient" src="https://raw.githubusercontent.com/Sudo-Sapient/.github/main/brand/sudo-sapient-horizontal-black.png" width="320">
+</picture>
+
 # .github for Sudo Sapient · POCs
 
 This repo holds the defaults that every repo in [Sudo Sapient · POCs](https://github.com/sudo-poc) uses unless it has its own copy, plus the organization's public profile.
